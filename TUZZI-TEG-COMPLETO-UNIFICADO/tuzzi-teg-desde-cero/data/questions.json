@@ -1,0 +1,646 @@
+{
+  "river": [
+    {
+      "text": "¿En qué año se fundó River Plate?",
+      "answer": "1901",
+      "acceptedAnswers": [
+        "1901"
+      ],
+      "options": [
+        "1901",
+        "1896",
+        "1906",
+        "1911"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de River Plate?",
+      "answer": "Enzo Francescoli",
+      "acceptedAnswers": [
+        "Enzo Francescoli"
+      ],
+      "options": [
+        "Enzo Francescoli",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "boca": [
+    {
+      "text": "¿En qué año se fundó Boca Juniors?",
+      "answer": "1905",
+      "acceptedAnswers": [
+        "1905"
+      ],
+      "options": [
+        "1905",
+        "1900",
+        "1910",
+        "1915"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Boca Juniors?",
+      "answer": "Juan Román Riquelme",
+      "acceptedAnswers": [
+        "Juan Román Riquelme"
+      ],
+      "options": [
+        "Juan Román Riquelme",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "independiente": [
+    {
+      "text": "¿En qué año se fundó Independiente?",
+      "answer": "1905",
+      "acceptedAnswers": [
+        "1905"
+      ],
+      "options": [
+        "1905",
+        "1900",
+        "1910",
+        "1915"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Independiente?",
+      "answer": "Ricardo Bochini",
+      "acceptedAnswers": [
+        "Ricardo Bochini"
+      ],
+      "options": [
+        "Ricardo Bochini",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "sanlorenzo": [
+    {
+      "text": "¿En qué año se fundó San Lorenzo?",
+      "answer": "1908",
+      "acceptedAnswers": [
+        "1908"
+      ],
+      "options": [
+        "1908",
+        "1903",
+        "1913",
+        "1918"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de San Lorenzo?",
+      "answer": "Leandro Romagnoli",
+      "acceptedAnswers": [
+        "Leandro Romagnoli"
+      ],
+      "options": [
+        "Leandro Romagnoli",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "racing": [
+    {
+      "text": "¿En qué año se fundó Racing Club?",
+      "answer": "1903",
+      "acceptedAnswers": [
+        "1903"
+      ],
+      "options": [
+        "1903",
+        "1898",
+        "1908",
+        "1913"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Racing Club?",
+      "answer": "Diego Milito",
+      "acceptedAnswers": [
+        "Diego Milito"
+      ],
+      "options": [
+        "Diego Milito",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "barcelona": [
+    {
+      "text": "¿En qué año se fundó el FC Barcelona?",
+      "answer": "1899",
+      "acceptedAnswers": [
+        "1899"
+      ],
+      "options": [
+        "1899",
+        "1894",
+        "1904",
+        "1909"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Barcelona?",
+      "answer": "Lionel Messi",
+      "acceptedAnswers": [
+        "Lionel Messi"
+      ],
+      "options": [
+        "Lionel Messi",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "realmadrid": [
+    {
+      "text": "¿En qué año se fundó el Real Madrid?",
+      "answer": "1902",
+      "acceptedAnswers": [
+        "1902"
+      ],
+      "options": [
+        "1902",
+        "1897",
+        "1907",
+        "1912"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Real Madrid?",
+      "answer": "Cristiano Ronaldo",
+      "acceptedAnswers": [
+        "Cristiano Ronaldo"
+      ],
+      "options": [
+        "Cristiano Ronaldo",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "atletico": [
+    {
+      "text": "¿En qué año se fundó el Atlético de Madrid?",
+      "answer": "1903",
+      "acceptedAnswers": [
+        "1903"
+      ],
+      "options": [
+        "1903",
+        "1898",
+        "1908",
+        "1913"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Atlético de Madrid?",
+      "answer": "Fernando Torres",
+      "acceptedAnswers": [
+        "Fernando Torres"
+      ],
+      "options": [
+        "Fernando Torres",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "milan": [
+    {
+      "text": "¿En qué año se fundó el AC Milan?",
+      "answer": "1899",
+      "acceptedAnswers": [
+        "1899"
+      ],
+      "options": [
+        "1899",
+        "1894",
+        "1904",
+        "1909"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Milan?",
+      "answer": "Paolo Maldini",
+      "acceptedAnswers": [
+        "Paolo Maldini"
+      ],
+      "options": [
+        "Paolo Maldini",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "inter": [
+    {
+      "text": "¿En qué año se fundó el Inter de Milán?",
+      "answer": "1908",
+      "acceptedAnswers": [
+        "1908"
+      ],
+      "options": [
+        "1908",
+        "1903",
+        "1913",
+        "1918"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Inter de Milán?",
+      "answer": "Javier Zanetti",
+      "acceptedAnswers": [
+        "Javier Zanetti"
+      ],
+      "options": [
+        "Javier Zanetti",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "juventus": [
+    {
+      "text": "¿En qué año se fundó la Juventus?",
+      "answer": "1897",
+      "acceptedAnswers": [
+        "1897"
+      ],
+      "options": [
+        "1897",
+        "1892",
+        "1902",
+        "1907"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Juventus?",
+      "answer": "Alessandro Del Piero",
+      "acceptedAnswers": [
+        "Alessandro Del Piero"
+      ],
+      "options": [
+        "Alessandro Del Piero",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "napoli": [
+    {
+      "text": "¿En qué año se fundó el Napoli?",
+      "answer": "1926",
+      "acceptedAnswers": [
+        "1926"
+      ],
+      "options": [
+        "1926",
+        "1921",
+        "1931",
+        "1936"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Napoli?",
+      "answer": "Diego Maradona",
+      "acceptedAnswers": [
+        "Diego Maradona"
+      ],
+      "options": [
+        "Diego Maradona",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "roma": [
+    {
+      "text": "¿En qué año se fundó la AS Roma?",
+      "answer": "1927",
+      "acceptedAnswers": [
+        "1927"
+      ],
+      "options": [
+        "1927",
+        "1922",
+        "1932",
+        "1937"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Roma?",
+      "answer": "Francesco Totti",
+      "acceptedAnswers": [
+        "Francesco Totti"
+      ],
+      "options": [
+        "Francesco Totti",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "mancity": [
+    {
+      "text": "¿En qué año se fundó el Manchester City?",
+      "answer": "1880",
+      "acceptedAnswers": [
+        "1880"
+      ],
+      "options": [
+        "1880",
+        "1875",
+        "1885",
+        "1890"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Manchester City?",
+      "answer": "Sergio Agüero",
+      "acceptedAnswers": [
+        "Sergio Agüero"
+      ],
+      "options": [
+        "Sergio Agüero",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "manutd": [
+    {
+      "text": "¿En qué año se fundó el Manchester United como Newton Heath?",
+      "answer": "1878",
+      "acceptedAnswers": [
+        "1878"
+      ],
+      "options": [
+        "1878",
+        "1873",
+        "1883",
+        "1888"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Manchester United?",
+      "answer": "Bobby Charlton",
+      "acceptedAnswers": [
+        "Bobby Charlton"
+      ],
+      "options": [
+        "Bobby Charlton",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "liverpool": [
+    {
+      "text": "¿En qué año se fundó el Liverpool FC?",
+      "answer": "1892",
+      "acceptedAnswers": [
+        "1892"
+      ],
+      "options": [
+        "1892",
+        "1887",
+        "1897",
+        "1902"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Liverpool?",
+      "answer": "Steven Gerrard",
+      "acceptedAnswers": [
+        "Steven Gerrard"
+      ],
+      "options": [
+        "Steven Gerrard",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "chelsea": [
+    {
+      "text": "¿En qué año se fundó el Chelsea?",
+      "answer": "1905",
+      "acceptedAnswers": [
+        "1905"
+      ],
+      "options": [
+        "1905",
+        "1900",
+        "1910",
+        "1915"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Chelsea?",
+      "answer": "Didier Drogba",
+      "acceptedAnswers": [
+        "Didier Drogba"
+      ],
+      "options": [
+        "Didier Drogba",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "arsenal": [
+    {
+      "text": "¿En qué año se fundó el Arsenal?",
+      "answer": "1886",
+      "acceptedAnswers": [
+        "1886"
+      ],
+      "options": [
+        "1886",
+        "1881",
+        "1891",
+        "1896"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Arsenal?",
+      "answer": "Thierry Henry",
+      "acceptedAnswers": [
+        "Thierry Henry"
+      ],
+      "options": [
+        "Thierry Henry",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "tottenham": [
+    {
+      "text": "¿En qué año se fundó el Tottenham Hotspur?",
+      "answer": "1882",
+      "acceptedAnswers": [
+        "1882"
+      ],
+      "options": [
+        "1882",
+        "1877",
+        "1887",
+        "1892"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Tottenham?",
+      "answer": "Harry Kane",
+      "acceptedAnswers": [
+        "Harry Kane"
+      ],
+      "options": [
+        "Harry Kane",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "bayern": [
+    {
+      "text": "¿En qué año se fundó el Bayern Múnich?",
+      "answer": "1900",
+      "acceptedAnswers": [
+        "1900"
+      ],
+      "options": [
+        "1900",
+        "1895",
+        "1905",
+        "1910"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Bayern Múnich?",
+      "answer": "Franz Beckenbauer",
+      "acceptedAnswers": [
+        "Franz Beckenbauer"
+      ],
+      "options": [
+        "Franz Beckenbauer",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "dortmund": [
+    {
+      "text": "¿En qué año se fundó el Borussia Dortmund?",
+      "answer": "1909",
+      "acceptedAnswers": [
+        "1909"
+      ],
+      "options": [
+        "1909",
+        "1904",
+        "1914",
+        "1919"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Borussia Dortmund?",
+      "answer": "Marco Reus",
+      "acceptedAnswers": [
+        "Marco Reus"
+      ],
+      "options": [
+        "Marco Reus",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "psg": [
+    {
+      "text": "¿En qué año se fundó el Paris Saint-Germain?",
+      "answer": "1970",
+      "acceptedAnswers": [
+        "1970"
+      ],
+      "options": [
+        "1970",
+        "1965",
+        "1975",
+        "1980"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de PSG?",
+      "answer": "Zlatan Ibrahimović",
+      "acceptedAnswers": [
+        "Zlatan Ibrahimović"
+      ],
+      "options": [
+        "Zlatan Ibrahimović",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ],
+  "marseille": [
+    {
+      "text": "¿En qué año se fundó el Olympique de Marsella?",
+      "answer": "1899",
+      "acceptedAnswers": [
+        "1899"
+      ],
+      "options": [
+        "1899",
+        "1894",
+        "1904",
+        "1909"
+      ]
+    },
+    {
+      "text": "¿Qué futbolista es una de las grandes leyendas históricas de Olympique de Marsella?",
+      "answer": "Jean-Pierre Papin",
+      "acceptedAnswers": [
+        "Jean-Pierre Papin"
+      ],
+      "options": [
+        "Jean-Pierre Papin",
+        "Un entrenador rival",
+        "Un árbitro internacional",
+        "Un jugador sin vínculo con el club"
+      ]
+    }
+  ]
+}

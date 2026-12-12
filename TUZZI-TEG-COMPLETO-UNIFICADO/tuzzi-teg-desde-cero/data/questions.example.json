@@ -1,0 +1,8 @@
+{
+  "_INSTRUCCIONES": "Copiar como questions.json. Cada club debe tener al menos 100 preguntas verificadas. Formato: {text, answer, acceptedAnswers:[{text,rare}], rareAnswers:[...], options:[A,B,C,D]}. Respuesta escrita exacta; cada respuesta alternativa puede marcarse rare:true para otorgar +4 puntos adicionales. Las opciones no reciben bonus de rareza.",
+  "river": [], "boca": [], "independiente": [], "sanlorenzo": [], "racing": [],
+  "barcelona": [], "realmadrid": [], "atletico": [],
+  "milan": [], "inter": [], "juventus": [], "napoli": [], "roma": [],
+  "mancity": [], "manutd": [], "liverpool": [], "chelsea": [], "arsenal": [], "tottenham": [],
+  "bayern": [], "dortmund": [], "psg": [], "marseille": []
+}

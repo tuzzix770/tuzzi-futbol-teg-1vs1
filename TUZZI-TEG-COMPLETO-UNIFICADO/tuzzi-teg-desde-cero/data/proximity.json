@@ -1,0 +1,140 @@
+{
+  "river": [
+    {
+      "text": "¿En qué año se fundó River Plate?",
+      "answer": 1901
+    }
+  ],
+  "boca": [
+    {
+      "text": "¿En qué año se fundó Boca Juniors?",
+      "answer": 1905
+    }
+  ],
+  "independiente": [
+    {
+      "text": "¿En qué año se fundó Independiente?",
+      "answer": 1905
+    }
+  ],
+  "sanlorenzo": [
+    {
+      "text": "¿En qué año se fundó San Lorenzo?",
+      "answer": 1908
+    }
+  ],
+  "racing": [
+    {
+      "text": "¿En qué año se fundó Racing Club?",
+      "answer": 1903
+    }
+  ],
+  "barcelona": [
+    {
+      "text": "¿En qué año se fundó Barcelona?",
+      "answer": 1899
+    }
+  ],
+  "realmadrid": [
+    {
+      "text": "¿En qué año se fundó Real Madrid?",
+      "answer": 1902
+    }
+  ],
+  "atletico": [
+    {
+      "text": "¿En qué año se fundó Atlético de Madrid?",
+      "answer": 1903
+    }
+  ],
+  "milan": [
+    {
+      "text": "¿En qué año se fundó Milan?",
+      "answer": 1899
+    }
+  ],
+  "inter": [
+    {
+      "text": "¿En qué año se fundó Inter de Milán?",
+      "answer": 1908
+    }
+  ],
+  "juventus": [
+    {
+      "text": "¿En qué año se fundó Juventus?",
+      "answer": 1897
+    }
+  ],
+  "napoli": [
+    {
+      "text": "¿En qué año se fundó Napoli?",
+      "answer": 1926
+    }
+  ],
+  "roma": [
+    {
+      "text": "¿En qué año se fundó Roma?",
+      "answer": 1927
+    }
+  ],
+  "mancity": [
+    {
+      "text": "¿En qué año se fundó Manchester City?",
+      "answer": 1880
+    }
+  ],
+  "manutd": [
+    {
+      "text": "¿En qué año se fundó Manchester United?",
+      "answer": 1878
+    }
+  ],
+  "liverpool": [
+    {
+      "text": "¿En qué año se fundó Liverpool?",
+      "answer": 1892
+    }
+  ],
+  "chelsea": [
+    {
+      "text": "¿En qué año se fundó Chelsea?",
+      "answer": 1905
+    }
+  ],
+  "arsenal": [
+    {
+      "text": "¿En qué año se fundó Arsenal?",
+      "answer": 1886
+    }
+  ],
+  "tottenham": [
+    {
+      "text": "¿En qué año se fundó Tottenham?",
+      "answer": 1882
+    }
+  ],
+  "bayern": [
+    {
+      "text": "¿En qué año se fundó Bayern Múnich?",
+      "answer": 1900
+    }
+  ],
+  "dortmund": [
+    {
+      "text": "¿En qué año se fundó Borussia Dortmund?",
+      "answer": 1909
+    }
+  ],
+  "psg": [
+    {
+      "text": "¿En qué año se fundó PSG?",
+      "answer": 1970
+    }
+  ],
+  "marseille": [
+    {
+      "text": "¿En qué año se fundó Olympique de Marsella?",
+      "answer": 1899
+    }
+  ]
+}
