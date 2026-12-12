@@ -1,0 +1,2923 @@
+{
+  "river": [
+    {
+      "text": "¿En qué año se fundó River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de River Plate?",
+      "answer": 1901,
+      "unit": "año"
+    }
+  ],
+  "boca": [
+    {
+      "text": "¿En qué año se fundó Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Boca Juniors?",
+      "answer": 1905,
+      "unit": "año"
+    }
+  ],
+  "independiente": [
+    {
+      "text": "¿En qué año se fundó Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Independiente?",
+      "answer": 1905,
+      "unit": "año"
+    }
+  ],
+  "sanlorenzo": [
+    {
+      "text": "¿En qué año se fundó San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de San Lorenzo?",
+      "answer": 1908,
+      "unit": "año"
+    }
+  ],
+  "racing": [
+    {
+      "text": "¿En qué año se fundó Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Racing Club?",
+      "answer": 1903,
+      "unit": "año"
+    }
+  ],
+  "barcelona": [
+    {
+      "text": "¿En qué año se fundó Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Barcelona?",
+      "answer": 1899,
+      "unit": "año"
+    }
+  ],
+  "realmadrid": [
+    {
+      "text": "¿En qué año se fundó Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Real Madrid?",
+      "answer": 1902,
+      "unit": "año"
+    }
+  ],
+  "atletico": [
+    {
+      "text": "¿En qué año se fundó Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Atlético de Madrid?",
+      "answer": 1903,
+      "unit": "año"
+    }
+  ],
+  "milan": [
+    {
+      "text": "¿En qué año se fundó Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Milan?",
+      "answer": 1899,
+      "unit": "año"
+    }
+  ],
+  "inter": [
+    {
+      "text": "¿En qué año se fundó Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Inter de Milán?",
+      "answer": 1908,
+      "unit": "año"
+    }
+  ],
+  "juventus": [
+    {
+      "text": "¿En qué año se fundó Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Juventus?",
+      "answer": 1897,
+      "unit": "año"
+    }
+  ],
+  "napoli": [
+    {
+      "text": "¿En qué año se fundó Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Napoli?",
+      "answer": 1926,
+      "unit": "año"
+    }
+  ],
+  "roma": [
+    {
+      "text": "¿En qué año se fundó Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Roma?",
+      "answer": 1927,
+      "unit": "año"
+    }
+  ],
+  "mancity": [
+    {
+      "text": "¿En qué año se fundó Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Manchester City?",
+      "answer": 1880,
+      "unit": "año"
+    }
+  ],
+  "manutd": [
+    {
+      "text": "¿En qué año se fundó Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Manchester United?",
+      "answer": 1878,
+      "unit": "año"
+    }
+  ],
+  "liverpool": [
+    {
+      "text": "¿En qué año se fundó Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Liverpool?",
+      "answer": 1892,
+      "unit": "año"
+    }
+  ],
+  "chelsea": [
+    {
+      "text": "¿En qué año se fundó Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Chelsea?",
+      "answer": 1905,
+      "unit": "año"
+    }
+  ],
+  "arsenal": [
+    {
+      "text": "¿En qué año se fundó Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Arsenal?",
+      "answer": 1886,
+      "unit": "año"
+    }
+  ],
+  "tottenham": [
+    {
+      "text": "¿En qué año se fundó Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Tottenham?",
+      "answer": 1882,
+      "unit": "año"
+    }
+  ],
+  "bayern": [
+    {
+      "text": "¿En qué año se fundó Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Bayern Múnich?",
+      "answer": 1900,
+      "unit": "año"
+    }
+  ],
+  "dortmund": [
+    {
+      "text": "¿En qué año se fundó Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Borussia Dortmund?",
+      "answer": 1909,
+      "unit": "año"
+    }
+  ],
+  "psg": [
+    {
+      "text": "¿En qué año se fundó PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de PSG?",
+      "answer": 1970,
+      "unit": "año"
+    }
+  ],
+  "marseille": [
+    {
+      "text": "¿En qué año se fundó Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de creación de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año comenzó la historia institucional de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año corresponde al nacimiento del club Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se constituyó Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año se remonta el origen de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año empezó a existir Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año marca la fundación oficial de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se estableció la institución Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año inicial de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año nació institucionalmente Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año identifica el origen histórico de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se organizó el club Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo se fundó el equipo Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año figura como fundación de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se puso en marcha Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año de nacimiento deportivo de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se creó la entidad Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año señala el comienzo de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año se fundó la entidad deportiva Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuándo comenzó la historia de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Qué año se considera el de fundación de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿En qué año fue creado el club Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿Cuál es el año histórico de fundación de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    },
+    {
+      "text": "¿A qué año pertenece la fundación de Olympique de Marsella?",
+      "answer": 1899,
+      "unit": "año"
+    }
+  ]
+}

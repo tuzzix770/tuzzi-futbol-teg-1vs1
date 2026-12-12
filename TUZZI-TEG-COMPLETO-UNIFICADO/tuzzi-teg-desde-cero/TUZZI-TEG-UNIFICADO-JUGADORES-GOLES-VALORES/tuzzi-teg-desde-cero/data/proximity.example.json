@@ -1,0 +1,4 @@
+{
+  "_INSTRUCCIONES": "Copiar como proximity.json. Cargar al menos 100 preguntas numéricas verificadas por territorio. Cada item: {text, answer}.",
+  "default": []
+}
