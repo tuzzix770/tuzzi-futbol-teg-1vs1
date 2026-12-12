@@ -1,0 +1,116 @@
+{
+  "asOf": "2026-11-19",
+  "description": "Datos parciales de jugadores actuales de clubes europeos cubiertos por el snapshot Transfermarkt; los goles corresponden a la liga 2025/26, no a la temporada 2026/27. Valores expresados en euros.",
+  "players": {
+    "mancity": [
+      {
+        "name": "Erling Haaland",
+        "club": "Manchester City",
+        "marketValueEUR": 220000000,
+        "marketValueLabel": "€220 millones",
+        "marketValueAsOf": "2026-11-19",
+        "season": "2025/26",
+        "leagueGoals": 27,
+        "marketValueSource": "Transfermarkt snapshot 2026-11-19",
+        "goalsSource": "FBref Big 5 2025-2026"
+      }
+    ],
+    "barcelona": [
+      {
+        "name": "Lamine Yamal",
+        "club": "Barcelona",
+        "marketValueEUR": 220000000,
+        "marketValueLabel": "€220 millones",
+        "marketValueAsOf": "2026-11-19",
+        "season": "2025/26",
+        "leagueGoals": 16,
+        "marketValueSource": "Transfermarkt snapshot 2026-11-19",
+        "goalsSource": "FBref Big 5 2025-2026"
+      }
+    ],
+    "inter": [
+      {
+        "name": "Lautaro Martínez",
+        "club": "Inter de Milán",
+        "marketValueEUR": 85000000,
+        "marketValueLabel": "€85 millones",
+        "marketValueAsOf": "2026-11-19",
+        "season": "2025/26",
+        "leagueGoals": 17,
+        "marketValueSource": "Transfermarkt snapshot 2026-11-19",
+        "goalsSource": "FBref Big 5 2025-2026"
+      }
+    ],
+    "bayern": [
+      {
+        "name": "Michael Olise",
+        "club": "Bayern Múnich",
+        "marketValueEUR": 180000000,
+        "marketValueLabel": "€180 millones",
+        "marketValueAsOf": "2026-11-19",
+        "season": "2025/26",
+        "leagueGoals": null,
+        "marketValueSource": "Transfermarkt snapshot 2026-11-19",
+        "goalsSource": null
+      },
+      {
+        "name": "Harry Kane",
+        "club": "Bayern Múnich",
+        "marketValueEUR": null,
+        "marketValueLabel": null,
+        "marketValueAsOf": null,
+        "season": "2025/26",
+        "leagueGoals": 36,
+        "marketValueSource": null,
+        "goalsSource": "FBref Big 5 2025-2026"
+      }
+    ],
+    "psg": [
+      {
+        "name": "João Neves",
+        "club": "PSG",
+        "marketValueEUR": 140000000,
+        "marketValueLabel": "€140 millones",
+        "marketValueAsOf": "2026-11-19",
+        "season": null,
+        "leagueGoals": null,
+        "marketValueSource": "Transfermarkt snapshot 2026-11-19",
+        "goalsSource": null
+      },
+      {
+        "name": "Khvicha Kvaratskhelia",
+        "club": "PSG",
+        "marketValueEUR": 140000000,
+        "marketValueLabel": "€140 millones",
+        "marketValueAsOf": "2026-11-19",
+        "season": null,
+        "leagueGoals": null,
+        "marketValueSource": "Transfermarkt snapshot 2026-11-19",
+        "goalsSource": null
+      },
+      {
+        "name": "Vitinha",
+        "club": "PSG",
+        "marketValueEUR": 140000000,
+        "marketValueLabel": "€140 millones",
+        "marketValueAsOf": "2026-11-19",
+        "season": null,
+        "leagueGoals": null,
+        "marketValueSource": "Transfermarkt snapshot 2026-11-19",
+        "goalsSource": null
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Transfermarkt market values snapshot, 19 Nov 2026",
+      "url": "https://huggingface.co/datasets/minmaxxxer/transfermarkt-player-market-values-2026-11",
+      "notes": "Dataset con valores de mercado de jugadores de las cinco grandes ligas, leído de Transfermarkt el 19/11/2026."
+    },
+    {
+      "name": "FBref Big 5 leagues 2025/26",
+      "url": "https://fbref.com/en/comps/Big5/2025-2026/playingtime/2025-2026-Big-5-European-Leagues-Stats",
+      "notes": "Goles de liga en temporada 2025/26."
+    }
+  ]
+}
